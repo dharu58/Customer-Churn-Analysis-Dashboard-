@@ -3,7 +3,7 @@
 An interactive business intelligence dashboard for exploring telecom-style customer churn, pricing sensitivity, contract stickiness, payment methods, and internet service segments.
 
 <!-- Replace the path below with your actual committed screenshot path (e.g., assets/dashboard.png) -->
-![Customer Churn Analysis Dashboard](assets/dashboard.png)
+![Customer Churn Analysis Dashboard](visuals/dashboard.png)
 
 ## Overview
 
